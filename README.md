@@ -181,3 +181,9 @@ Core application modules, authentication, role-based access control, inventory o
 The StockWise dashboard provides an overview of inventory and business operations.
 
 ![StockWise Dashboard](docs/screenshots/dashboard.png)
+
+### Reports
+
+The Reports module provides insights into inventory and business operations.
+
+![StockWise Reports](docs/screenshots/reports.png)
