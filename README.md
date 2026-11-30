@@ -175,3 +175,9 @@ Core application modules, authentication, role-based access control, inventory o
 ---
 
 **Developed as a Full Stack Java project using Java, Spring Boot, React, and MySQL.**
+
+## Dashboard Preview
+
+The StockWise dashboard provides an overview of inventory and business operations.
+
+![StockWise Dashboard](docs/screenshots/dashboard.png)
