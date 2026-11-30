@@ -1,0 +1,41 @@
+
+# Local application configuration and secrets
+**/application.properties
+**/application-*.properties
+!**/application-example.properties
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+*.class
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local backups
+*-backup-*/
+*.backup
+*.backup-*
+*.bak
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# All backup files
+*backup*
+
+# Internal setup script - review separately before publishing
+backend/StockWise_Authentication_RBAC_Setup.ps1
+*.bak*
